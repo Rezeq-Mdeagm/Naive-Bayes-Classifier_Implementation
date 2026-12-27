@@ -19,3 +19,12 @@ The data file contains both continuous and categorical attributes.
               
 3) Train : A file containing records used to build the classifier.
 4) Test  : A file that contains records that you will need to classify .
+
+
+## Example
+
+One of the conditional probabilities a Naive Bayes classifier learns from `train.csv`: the outcome of the previous campaign, given the class.
+
+![Bar chart of previous campaign outcome for each class](docs/images/conditional-probability.png)
+
+The data is the Bank Marketing dataset by Moro et al. (2011).
